@@ -1,0 +1,6 @@
+[
+  {"nombre": "Mi equipo", "host": "127.0.0.1"},
+  {"nombre": "Router", "host": "192.168.1.1"},
+  {"nombre": "DNS Google", "host": "8.8.8.8", "puerto": 53},
+  {"nombre": "GitHub web", "host": "github.com", "puerto": 443}
+]
